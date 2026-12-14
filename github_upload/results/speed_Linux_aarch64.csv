@@ -1,6 +1,0 @@
-﻿device,model,size_mb,median_ms_4threads,median_ms_1thread,memory_mb,measured_at
-Linux aarch64,fp32,8.50,12.38,22.99,28.1,2026-12-15
-Linux aarch64,dynamic,2.40,47.41,26.59,22.1,2026-12-15
-Linux aarch64,float16,4.29,12.37,23.19,33.0,2026-12-15
-Linux aarch64,int8,2.60,16.73,38.66,9.8,2026-12-15
-Linux aarch64,int4,1.29,16.70,38.69,10.8,2026-12-15
