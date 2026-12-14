@@ -1,0 +1,4 @@
+﻿device,video,model,gate,frames,ai_runs,cpu_pct,watts,idle_watts,found,measured_at
+Linux aarch64,webcam,fp32,0,453,453,99,2.89,2.00,toothbrush toothbrush keyboard,2026-12-15
+Linux aarch64,webcam,int4,0,453,453,91,3.28,2.00,toothbrush headset keyboard,2026-12-15
+Linux aarch64,webcam,int4,1,453,438,88,2.79,2.00,toothbrush headset keyboard,2026-12-15

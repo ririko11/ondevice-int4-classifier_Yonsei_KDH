@@ -1,0 +1,5 @@
+﻿device,model,size_mb,median_ms_4threads,median_ms_1thread,memory_mb,measured_at
+Windows AMD64,fp32,8.50,7.46,18.06,26.9,2026-12-14 15:17
+Windows AMD64,dynamic,2.40,761.99,1708.89,21.5,2026-12-14 15:18
+Windows AMD64,float16,4.29,8.07,16.55,31.4,2026-12-14 15:18
+Windows AMD64,int8,2.60,10.36,22.84,11.9,2026-12-14 15:19
